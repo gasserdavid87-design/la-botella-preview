@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 112 212" fill="#C9AB6E">
+  <defs>
+    <path id="b" d="M40 4 H60 V22 H57 V48 Q57 56 66 60 L74 64 Q80 67 80 74 V192 Q80 196 76 196 H24 Q20 196 20 192 V74 Q20 67 26 64 L34 60 Q43 56 43 48 V22 H40 Z"/>
+    <clipPath id="t"><polygon points="0,0 100,0 100,126 78,126 50,104 22,118 0,118"/></clipPath>
+    <clipPath id="l"><polygon points="0,118 22,118 50,104 45,126 58,146 40,160 22,150 0,150"/></clipPath>
+    <clipPath id="r"><polygon points="50,104 78,126 100,126 100,162 78,162 58,146 45,126"/></clipPath>
+    <clipPath id="o"><polygon points="0,150 22,150 40,160 58,146 78,162 100,162 100,200 0,200"/></clipPath>
+  </defs>
+  <g clip-path="url(#t)" transform="translate(0 -5)"><use href="#b"/></g>
+  <g clip-path="url(#l)" transform="translate(-2.5 0)"><use href="#b"/></g>
+  <g clip-path="url(#r)" transform="translate(2.5 -1.5)"><use href="#b"/></g>
+  <g clip-path="url(#o)" transform="translate(0 3)"><use href="#b"/></g>
+</svg>
